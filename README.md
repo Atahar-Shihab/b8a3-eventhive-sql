@@ -104,7 +104,7 @@ Explanation: First, `WHERE b.status = 'confirmed'` removes cancelled bookings be
 - Tested in PostgreSQL 15 using the provided sample dataset (5 users, 7 events, 15 bookings)
 
 ## Viva Video
-[EventHive Viva Video](YOUR_VIVA_VIDEO_PUBLIC_LINK_HERE)
+[EventHive Viva Video](https://drive.google.com/file/d/1i2lLyEMaCsGvIrbhzOu8azFQftq6I9ug/view?usp=sharing)
 
 ## Conclusion
 EventHive shows how to model a real-world booking system with three related PostgreSQL tables and write clear SQL reports using joins, existence checks, filters, and aggregate grouping.
