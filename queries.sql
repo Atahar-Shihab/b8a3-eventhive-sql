@@ -1,4 +1,4 @@
--- EventHive Â· queries.sql
+-- EventHive - queries.sql
 -- Database: PostgreSQL
 -- Tables used: users, events, bookings
 
