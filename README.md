@@ -71,7 +71,7 @@ Attributes:
 | Users <-> Events | M:N | M:N | A user can attend many events and an event can have many attendees. This works through the `bookings` table. |
 
 ## ERD
-[EventHive ERD on drawSQL](YOUR_DRAWSQL_PUBLIC_LINK_HERE)
+[EventHive ERD on drawSQL](https://drawsql.app/draw?t=8ad0a763-7b1d-4c11-9258-c889791b8e1d&view=1)
 
 ## queries.sql Explanation
 
